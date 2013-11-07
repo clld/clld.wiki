@@ -2,4 +2,5 @@ This tutorial describes how to use data served by clld apps (like [APiCS](http:/
 
 As explained in the [tilemill docs](https://www.mapbox.com/tilemill/docs/manual/adding-layers/), data can be imported in the GeoJSON format from a public HTTP URL. clld apps provide exactly such URLs, e.g. to get the GeoJSON data of an APiCS feature simply append '.geojson' to the URL in your browser's location bar when looking at a feature: <http://apics-online.info/parameters/3.geojson>. Now tilemill doesn't recognize nested structures in the GeoJSON 'properties' fields, therefore clld apps provide another variant of GeoJSON data with flattened properties to use with tilemill. Again, this data is just one URL away: <http://apics-online.info/parameters/3.flat.geojson>.
 
-[script to jumpstart tilemill project](https://github.com/clld/clld/blob/master/clld/scripts/tilemill.py)
+To jumpstart a tilemill project (i.e. to create a project directory as described [here](https://www.mapbox.com/tilemill/docs/manual/files-directories/)), you can run
+[a python 2.7 script](https://github.com/clld/clld/blob/master/clld/scripts/tilemill.py). This script will create a zip-file which can be unzipped into the [project directory of your tilemill installation](https://www.mapbox.com/tilemill/docs/manual/files-directories/#directory_overview).
