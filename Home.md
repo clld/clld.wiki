@@ -1,3 +1,4 @@
-Welcome to the clld wiki!
+## Tutorials
 
-* [[tilemill tutorial|Tilemill]]
+* [[Tilemill]]
+* [[Running clld apps locally]]
