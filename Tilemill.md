@@ -20,4 +20,31 @@ We may be interested in comparing lexical data from the [the World Loanword Data
 
 To do so, we can create three layers, two with data from WOLD using http://wold.livingsources.org/meaning/4-31.flat.geojson and http://wold.livingsources.org/meaning/4-33.flat.geojson as datasources, and one with data from WALS using http://wals.info/feature/129A.flat.geojson as datasource.
 
-To compare the data, we can display the words for the meaning "the hand" and for the meaning "the arm"
+To compare the data, we can display the words for the meaning "the hand" and for the meaning "the arm" and colored dots for the values of the feature "Hand and Arm":
+
+  #wold-hand {
+    text-wrap-width: 200;
+    text-allow-overlap: true;
+    text-face-name: "DejaVu Sans Bold";
+    text-name: [values_0_name];
+    text-vertical-alignment: top;
+    text-dy: -2;
+  }
+
+  #wold-arm {
+    text-wrap-width: 200;
+    text-allow-overlap: true;
+    text-face-name: "DejaVu Sans Bold";
+    text-name: [values_0_name];
+    text-vertical-alignment: bottom;
+    text-dy: 2;
+  }
+
+  #wals-hand-and-arm {
+    [values_0_domainelement_name="Different"] {
+    	marker-fill: green;
+    }
+    [values_0_domainelement_name="Identical"] {
+  	marker-fill: red;
+    }
+  }
