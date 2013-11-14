@@ -22,29 +22,29 @@ To do so, we can create three layers, two with data from WOLD using http://wold.
 
 To compare the data, we can display the words for the meaning "the hand" and for the meaning "the arm" and colored dots for the values of the feature "Hand and Arm":
 
-  #wold-hand {
-    text-wrap-width: 200;
-    text-allow-overlap: true;
-    text-face-name: "DejaVu Sans Bold";
-    text-name: [values_0_name];
-    text-vertical-alignment: top;
-    text-dy: -2;
-  }
+    #wold-hand {
+      text-wrap-width: 200;
+      text-allow-overlap: true;
+      text-face-name: "DejaVu Sans Bold";
+      text-name: [values_0_name];
+      text-vertical-alignment: top;
+      text-dy: -2;
+    }
 
-  #wold-arm {
-    text-wrap-width: 200;
-    text-allow-overlap: true;
-    text-face-name: "DejaVu Sans Bold";
-    text-name: [values_0_name];
-    text-vertical-alignment: bottom;
-    text-dy: 2;
-  }
+    #wold-arm {
+      text-wrap-width: 200;
+      text-allow-overlap: true;
+      text-face-name: "DejaVu Sans Bold";
+      text-name: [values_0_name];
+      text-vertical-alignment: bottom;
+      text-dy: 2;
+    }
 
-  #wals-hand-and-arm {
-    [values_0_domainelement_name="Different"] {
+    #wals-hand-and-arm {
+      [values_0_domainelement_name="Different"] {
     	marker-fill: green;
-    }
-    [values_0_domainelement_name="Identical"] {
+      }
+      [values_0_domainelement_name="Identical"] {
   	marker-fill: red;
+      }
     }
-  }
