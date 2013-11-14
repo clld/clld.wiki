@@ -10,3 +10,14 @@ For example running
     python tilemill.py http://apics-online.info/parameters/6
 
 will create the file apics-online-info-6.zip
+
+
+## Examples
+
+### Combining data from WALS and WOLD
+
+We may be interested in comparing lexical data from the [the World Loanword Database](http://wold.livingsources.org) with a [WALS](http://wals.info) feature.
+
+To do so, we can create three layers, two with data from WOLD using http://wold.livingsources.org/meaning/4-31.flat.geojson and http://wold.livingsources.org/meaning/4-33.flat.geojson as datasources, and one with data from WALS using http://wals.info/feature/129A.flat.geojson as datasource.
+
+To compare the data, we can display the words for the meaning "the hand" and for the meaning "the arm"
