@@ -16,7 +16,7 @@ will create the file apics-online-info-6.zip
 
 ### Combining data from WALS and WOLD
 
-We may be interested in comparing lexical data from the [the World Loanword Database](http://wold.livingsources.org) with a [WALS](http://wals.info) feature.
+We may be interested in comparing lexical data from the [the World Loanword Database](http://wold.clld.org) with a [WALS](http://wals.info) feature.
 
 To do so, we can create three layers, two with data from WOLD using http://wold.clld.org/meaning/4-31.flat.geojson and http://wold.clld.org/meaning/4-33.flat.geojson as datasources, and one with data from WALS using http://wals.info/feature/129A.flat.geojson as datasource.
 
